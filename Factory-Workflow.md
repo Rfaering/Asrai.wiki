@@ -40,3 +40,11 @@ Use a recent feature PR or blocked capability. Bring the managing issue, PR and 
 - **Evidence.** Which example, report or screenshot helped the owner verify the outcome? What was missing or took the most time to produce?
 
 Pick one improvement to trial on the next comparable capability. Record the change, who will try it, the measure and the success criterion on the managing issue. For example, include the reproduction command in the builder handoff and check whether the reviewer can reproduce the behavior without a follow-up. At the end of the trial, use the result to decide whether to keep, revise or drop the change. Route any change to the checked-in workflow through a separate factory PR.
+
+## Manual wiki refresh
+
+The workflow was reviewed against Asrai source revision [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d) on 2026-12-07. The selector found all 18 capabilities accepted and returned no next work. Independent acceptance for the audited source passed all 138 checks. See the [architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) for provenance and the [manual refresh procedure](https://github.com/Rfaering/Asrai/wiki/Refresh-the-Architecture-and-Workflow) for updating this page and the module assessments together.
+
+### Workflow example
+
+FC018 ran through issue #43 and PR #65. The final PR head passed independent acceptance and the merge recorded FC018 in the accepted list. GitHub closed the issue at merge. The visible records establish those endpoints. Time spent in builder and reviewer handoffs remains unknown. [Managing issue](https://github.com/Rfaering/Asrai/issues/43) · [Feature PR](https://github.com/Rfaering/Asrai/pull/65) · [Final independent acceptance job](https://github.com/Rfaering/Asrai/actions/runs/47869348758/job/146804532254) · [Accepted list at merge](https://github.com/Rfaering/Asrai/blob/5353f0bb831f2e282ccc581ad2bba411492efc10/specs/accepted.json#L16-L20)
