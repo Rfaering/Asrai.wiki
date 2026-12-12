@@ -43,6 +43,10 @@ Use a recent feature PR or blocked capability. Bring the managing issue, PR and 
 
 Pick one improvement to trial on the next comparable capability. Record the change, who will try it, the measure and the success criterion on the managing issue. For example, include the reproduction command in the builder handoff and check whether the reviewer can reproduce the behavior without a follow-up. At the end of the trial, use the result to decide whether to keep, revise or drop the change. Route any change to the checked-in workflow through a separate factory PR.
 
-## Manual wiki refresh
+## How the architecture wiki stays current
 
-See the [manual refresh procedure](https://github.com/Rfaering/Asrai/wiki/Refresh-the-Architecture-and-Workflow) to revisit this example or update the architecture assessments.
+In [PR #78](https://github.com/Rfaering/Asrai/pull/78), every PR names the affected [Architecture](https://github.com/Rfaering/Asrai/wiki/Architecture) pages and explains what changes, or why the boundaries stay the same. The reviewer checks that explanation.
+
+At the start of any of the three commands, the orchestrator compares the published wiki with merged main. It updates affected pages and resolved findings even if there is no ready capability. A merge observed during a run gets the same check. A merge between runs waits for the next command. No extra command or owner step is needed.
+
+See [routine updates and full audits](https://github.com/Rfaering/Asrai/wiki/Refresh-the-Architecture-and-Workflow) for the evidence and scoring rules.

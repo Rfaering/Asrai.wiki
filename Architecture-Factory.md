@@ -1,6 +1,12 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d) · [Factory Workflow](https://github.com/Rfaering/Asrai/wiki/Factory-Workflow)
 
+## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
+
+The factory tests now reconstruct the acceptance state before animation to keep the historical readiness example stable. A separate test demonstrates the real handoff from [FC019](https://github.com/Rfaering/Asrai/pull/73) to [FC020](https://github.com/Rfaering/Asrai/pull/76). Both are accepted. The selector has no remaining ready work at this revision. [Readiness setup](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/factory/tests/backlog.test.mjs#L47-L54) · [Dependency test](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/factory/tests/backlog.test.mjs#L92-L106) · [Accepted IDs](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/specs/accepted.json#L1-L22)
+
 ## Interface and ownership
+
+*The assessment and scores below describe the original audit at 978299b.*
 
 The factory reads the capability DAG and merged acceptance set. It computes stages and selects the lowest-priority-number ready capability. Its CLI writes the work packet, and the checked-in workflow describes human and agent handoffs. The PR context validates metadata and changed paths. The trusted feature gate requires separate clean checkouts, checks the next capability and exact acceptance entry, runs evaluation, then checks report-derived screenshot coverage, committed PNG signatures and PR-head URLs. [Work selection](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/factory/backlog.mjs#L1-L15) · [Task packet](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/factory/cli.mjs#L4-L18) · [Handoffs](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/factory/workflow.json#L1-L29) · [PR context](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/factory/review.mjs#L9-L54) · [Trusted gate](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/factory/ci-accept.mjs#L11-L59)
 

@@ -1,6 +1,12 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
+
+Two different timestamps can be required to produce identical bytes. The engine saves each sampled response and checks a hold against the specified earlier sample. Browser measurements feed the paint, completion stroke and handoff comparisons in `frame-motion.mjs`. The explorer uses the same verdict. [Hold check](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/evaluation/engine.mjs#L169-L182) · [Motion checks](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/evaluation/lib/frame-motion.mjs#L9-L53)
+
 ## Interface and ownership
+
+*The assessment and scores below describe the original audit at 978299b.*
 
 `createEngine(candidate)` exposes `runPhase`, `runCase`, `runFrameCase` and `close`. It takes fixture and policy data and returns product responses with expectation outcomes. `evaluate(options)` loads the sealed contract, selects capability dependencies and accepted regressions, runs the engine, checks source and contract digests before and after the run, and writes a structured report. The factory uses the runner. The explorer uses the engine directly. [Runner](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/evaluation/run.mjs#L9-L71) · [Engine interface](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/evaluation/engine.mjs#L273-L281) · [Factory caller](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/factory/ci-accept.mjs#L29-L45) · [Explorer caller](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/docs/reviews/interactive/preview.mjs#L116-L135)
 

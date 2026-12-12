@@ -1,6 +1,12 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
+
+Animation supplies eased progress. The renderer turns it into fill and stroke values and a partially drawn completion check. For a handoff, the sampler supplies both the center and radius of the circle. The renderer draws that circle after the nodes, so it remains visible at the ports. [Paint and checks](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/render.mjs#L26-L85) · [Marker and paint order](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/render.mjs#L127-L142)
+
 ## Interface and ownership
+
+*The assessment and scores below describe the original audit at 978299b.*
 
 `renderFlowchart(model, scene, overrides, options)` returns an SVG string. The options carry a node-state map and an optional marker point. The module imports nothing. It owns XML text serialization, safe static SVG construction for parser-produced data, layering, palette defaults and overrides, accessible title and image role, labels, arrows and frame decorations. The dispatcher supplies consistent model and scene data, then returns the SVG alongside the scene. The trusted inspector measures drawn SVG independently. [Renderer](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/render.mjs#L1-L72) · [Assembly](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/render.mjs#L75-L104) · [Call sites](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/index.mjs#L23-L44) · [Inspection](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/evaluation/engine.mjs#L17-L49)
 

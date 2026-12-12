@@ -1,6 +1,12 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
+
+The frame branch lays out the graph once, asks animation to validate all routes and returns any diagnostic before sampling. The dispatcher no longer counts route points or chooses a diagnostic location. The JSON boundary stays the same. [Frame dispatch](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/index.mjs#L17-L30) · [Route diagnostics](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/animation.mjs#L181-L195)
+
 ## Interface and ownership
+
+*The assessment and scores below describe the original audit at 978299b.*
 
 The Node adapter accepts one UTF-8 JSON request on stdin. It delegates to the in-process API `execute(request)` and serializes one response to stdout on success. A decode or dispatch error goes to stderr with exit code 2. `execute` dispatches protocol v1 requests for `validate`, `parse`, `layout`, `render` and `renderFrame`. Results carry diagnostics, a model, a scene, or a scene and SVG. Diagram rejection is a normal result with `accepted: false`. An invalid source type or frame timestamp throws. Unknown operations and protocol versions return the unimplemented response. [Protocol](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/specs/protocol.md#L1-L39) · [Frame request](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/specs/protocol.md#L56-L64) · [Adapter](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/adapter.mjs#L1-L12) · [Dispatch](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/index.mjs#L6-L48)
 

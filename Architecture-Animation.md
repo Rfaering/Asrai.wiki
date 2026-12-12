@@ -1,6 +1,14 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
+
+A frame can now show a completed node while a marker starts its next trip. The parser groups events by node and rejects overlapping movements. `sampleNodeStates` returns the previous state, target and eased progress. `sampleEdgeMarker` selects the active interval and supplies position and radius. It uses the layout route without changing the scene. [Timelines](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/animation.mjs#L60-L88) · [Node sampling](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/animation.mjs#L142-L168) · [Marker sampling](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/animation.mjs#L197-L238)
+
+**Resolved in FC020.** Animation now owns route eligibility and diagnostic locations, including for movements outside the sampled interval. The remaining coupling is edge identity. A movement still indexes the model and scene by position. [Route checks](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/animation.mjs#L170-L195) · [Inactive route tests](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/tests/animation.test.mjs#L316-L337)
+
 ## Interface and ownership
+
+*The assessment and scores below describe the original audit at 978299b.*
 
 `renderFrame` takes one complete animated-flowchart document and a nonnegative safe-integer timestamp. The animation parser rewrites the graph header for the static parser, then returns its document with source-ordered node events and an optional directed edge movement with source coordinates. Pure samplers produce a node-state map and an optional marker position. The dispatcher supplies the layout route and the renderer draws the frame. [Frame protocol](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/specs/protocol.md#L56-L64) · [Parser](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/animation.mjs#L10-L79) · [Samplers](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/animation.mjs#L81-L103) · [Orchestration](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/index.mjs#L17-L33)
 

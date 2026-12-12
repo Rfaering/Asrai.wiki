@@ -1,6 +1,12 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
+
+The layout interface stayed the same, but its consumers gained a constraint. A handoff needs a forward horizontal path between the center ports of two rounded nodes. Animation checks those properties after layout. Both animation and SVG rendering still pair scene entries by model order. [Handoff constraints](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/animation.mjs#L170-L195) · [Renderer pairing](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/render.mjs#L114-L121)
+
 ## Interface and ownership
+
+*The assessment and scores below describe the original audit at 978299b.*
 
 `layoutFlowchart(model)` returns a scene with canvas dimensions, node boxes, edge point arrays and optional group rectangles. It imports no modules. It hides component discovery, rank assignment with cycle handling, four-direction placement, projected links between group representatives, orthogonal routes and separate ports for multiple edge occurrences. It receives model data from the dispatcher and supplies scene data to SVG and frame resolution. [Scene contract](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/specs/protocol.md#L40-L46) · [Ranking and placement](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/layout.mjs#L7-L88) · [Groups and routing](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/layout.mjs#L139-L249) · [Call sites](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/src/index.mjs#L23-L44)
 

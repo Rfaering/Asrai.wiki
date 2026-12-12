@@ -1,6 +1,12 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
+
+The browser inspector now measures the drawn length and five points along a completion check. It transforms a marker’s center and radius into drawing coordinates. The evaluator uses these observations to decide whether the frame matches the authored expectation. [Check geometry](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/reference/browser.mjs#L259-L289) · [Marker geometry](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/reference/browser.mjs#L310-L330) · [Comparison](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/evaluation/lib/frame-motion.mjs#L14-L53)
+
 ## Interface and ownership
+
+*The assessment and scores below describe the original audit at 978299b.*
 
 `reference/` owns a pinned Mermaid and Playwright package and a local Chromium service helper. `observe(browser, source, config, options)` records oracle acceptance, a normalized graph and optional rendering observations. `inspectSvg(browser, svg, options)` independently measures the candidate's SVG after XML and allowlist checks. Oracle verification compares fixtures with live observations. Candidate inspection is called by the shared evaluator, while product source has no import into this package. The browser uses a fixed context and blocks external network requests. [Pin](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/reference/package.json#L1-L13) · [Browser and oracle](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/reference/browser.mjs#L13-L69) · [Candidate inspection](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/reference/browser.mjs#L102-L126) · [Evaluator call](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/evaluation/engine.mjs#L106-L117) · [Layer rules](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/factory/dependencies.mjs#L5-L22)
 

@@ -1,6 +1,14 @@
-Run this review on demand after a meaningful module or workflow change, or when the owner asks for another snapshot. The audit and retrospective are manual. Start with the [architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) and the [Factory Workflow](https://github.com/Rfaering/Asrai/wiki/Factory-Workflow).
+## Routine updates
 
-## Run the review
+The three skills in [PR #78](https://github.com/Rfaering/Asrai/pull/78) share one [upkeep procedure](https://github.com/Rfaering/Asrai/blob/a3fbb2ecaad58855ca224ed000447caf07b05079/docs/github-workflow.md#keep-the-architecture-wiki-current). Each PR states its architecture impact. At stage entry and after an observed merge, the orchestrator checks the published [architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) against fetched main. If a merge happens between runs, the next run covers it.
+
+Review the whole pending range against the source, PR notes and checks. Update affected pages, pin evidence, resolve outdated findings and adjust [Factory Workflow](https://github.com/Rfaering/Asrai/wiki/Factory-Workflow) if the handoffs changed. Keep dates and scores attached to their original evidence. An approved specification can change the contract before the engine implements it.
+
+For both routine updates and full audits, keep exactly one `<!-- asrai-reviewed-main: FULL_SHA -->` comment in the index. Advance it to the full 40-character main commit only after reviewing the entire range. For a change with no architectural impact, only that comment needs to change. Publish the index and pages together. Fetch both repositories again and verify with `node factory/architecture.mjs <wiki-checkout>`. Report gaps or failed checks. Recover a lost checkpoint from the last verified wiki revision or perform a full audit.
+
+## Full audit and retrospective
+
+Use this deeper review when the owner requests a new assessment or a boundary has changed enough to revisit its scores.
 
 1. Fetch `origin/main` and record its full SHA and review date. Inspect that revision in a clean checkout. Clone or update `https://github.com/Rfaering/Asrai.wiki.git` separately. Read the prior index and Factory Workflow page. Use the prior audit SHA to identify changed modules, call sites, tests, specifications, ADRs and workflow rules.
 2. Trace the normal entry points and actual dependency direction. For each changed assessment, check inputs, outputs, invariants, who supplies them, what complexity the boundary hides and which assumptions leak through. Re-score using the index anchors. Attach `blob/<full-source-sha>/<path>#Lx-Ly` evidence to every changed score. Keep an older page revision if its evidence has yet to be revalidated. Label inferred rationale and unknowns. Keep earlier findings until evidence resolves or supersedes them.

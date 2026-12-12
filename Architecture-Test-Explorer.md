@@ -1,6 +1,12 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
+
+The preview forwards expected paint, check progress, marker phase and held timestamps to the UI. The UI formats them for the selected sample. One browser test checks that the same frame shows a completed check and 15.625% of eased travel. [Sample catalog](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/docs/reviews/interactive/preview.mjs#L41-L52) · [Expectation display](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/docs/reviews/interactive/review.mjs#L111-L136) · [Browser example](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/docs/reviews/interactive/verify-frames.mjs#L90-L99)
+
 ## Interface and ownership
+
+*The assessment and scores below describe the original audit at 978299b.*
 
 The loopback preview server exposes a catalog and case run and check endpoints. It reads trusted cases, policy and generated checks from its own checkout and accepts an optional separate candidate path. The browser presents the fixture, actual response and evaluator verdict. Its frame catalog exposes one view per distinct timestamp, while the engine still checks the full sample sequence. Capture accepts a passing report and candidate checkout, verifies both digests before and after browsing, waits for visible matches and writes the PNG evidence. [Server inputs and catalog](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/docs/reviews/interactive/preview.mjs#L13-L59) · [Frame adaptation](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/docs/reviews/interactive/preview.mjs#L61-L78) · [API](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/docs/reviews/interactive/preview.mjs#L110-L135) · [Capture](https://github.com/Rfaering/Asrai/blob/978299b0b07a90cb9db244a827b2689bd00f8a4d/docs/reviews/interactive/capture.mjs#L15-L67)
 
