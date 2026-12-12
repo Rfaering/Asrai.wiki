@@ -1,34 +1,36 @@
-Asrai takes a requested outcome from a GitHub issue through a specified capability, independent acceptance checks, and an owner-reviewed pull request.
+Choose the stage that fits your question. In a checkout containing [PR #78](https://github.com/Rfaering/Asrai/pull/78), type `/` in Codex and select a skill. Review happens at the end of each stage. The owner decides when to proceed.
 
-```text
-Issue → Discovery and specification if needed → Ready queue
-Ready queue → Build → Independent review → Feature PR and CI → Owner merge → Accepted on main
+## General exploration
 
-Review finding → Fix → Independent review
-```
+> /asrai-explore How could a viewer tell when a handoff has arrived?
 
-## From issue to ready work
+A conversation, issue or sketch is enough to start. Try a small example and show the result. A quick answer can stay in chat. Save reusable prototypes and observations as discoveries. The owner can iterate, park the idea or choose a direction.
 
-1. Track the outcome and its stage on the GitHub issue. If behavior is unclear or deferred, record discovery using public documentation and observed reference behavior. Define the scope and executable cases in a separate reviewed PR.
-2. Run `npm run factory:next` and use the packet in `.factory/task.json`. The selector chooses the lowest-priority-number specified capability whose dependencies are all accepted on `main`. Deferred capabilities stay out of the implementation queue.
-3. The orchestrator creates one candidate worktree and hands off the issue, task packet, worktree and trusted base revision. Keep the issue stage current as work starts, moves to review and merges. [Feature PR workflow](https://github.com/Rfaering/Asrai/blob/main/docs/github-workflow.md)
+## Spec and breakdown
 
-## Handoffs and acceptance
+> /asrai-spec Use the handoff study in #68 to define two sequential transfers.
 
-| Role | Deliverable |
-| --- | --- |
-| Builder | Commit changes in `src/` and focused tests in `tests/`. Run `npm run check`, `npm test` and `npm run evaluate -- --capability FCxxx`. Hand off changed interfaces, reproduction steps and known limitations. |
-| Independent reviewer | Review the committed candidate and its tests. From a separate trusted base checkout, run the base-owned evaluator for the selected capability, its dependencies and all accepted regressions. Return findings, the reviewed source digest and the report path. |
-| Fixer, if needed | Commit corrections and send the updated candidate back to the reviewer. Changes to candidate source or the trusted contract require fresh review and evidence. |
-| Separate PR author | Use the passing report to capture the related cases and phases in the live test explorer. Add the technical explanation, worked example, related tests, independent review outcome, reproduction steps and limitations. Embed the screenshots at immutable PR-head URLs, append exactly one capability ID to `specs/accepted.json`, and open or update the feature PR with `Closes #N`. |
-| Owner | Review the PR and CI checks, then decide whether to merge. The merge closes the issue, records acceptance on `main`, and makes the capability available to later work selection and regression runs. |
+Start here if the direction is already clear. The example above is a completed study. Running it today will find [spec PR #72](https://github.com/Rfaering/Asrai/pull/72) and report both capabilities as accepted.
 
-The trusted base owns the fixtures, policy, accepted IDs, shared evaluation engine, pinned browser and explorer. The candidate supplies its product source. Capture verifies the report's source and contract digests and waits for each related expectation to pass in the explorer. CI reruns acceptance and checks the evidence coverage, PR-head links and PNG signatures. The reviewer checks that the captures show the stated behavior. Machine reports live in ignored `artifacts/` or CI. [Evaluation and trust](https://github.com/Rfaering/Asrai/blob/main/docs/evaluation.md)
+For new work, one draft specification PR ties the goal to worked examples, executable checks and the implementation issues. Each issue describes a separately testable capability. The reviewer checks that the examples distinguish correct behavior from a plausible failure. The owner reviews the scope and merges the specification.
 
-## Failures and contract changes
+## Implementation
 
-- Classify the failure using `factory/workflow.json` and minimize the input. Record the reference version, command, input, expected and actual behavior, source digest, and cause or correction. Fix product failures and return to independent review. Resolve infrastructure failures before evaluation can pass. After three attempts without improvement, record the blockage and select independent ready work.
-- Route contract ambiguities or suspected oracle drift back through discovery with the minimal reproduction. Specification, fixture, reference, evaluator, explorer and other factory changes go through separate reviewed PRs with a linked issue and concrete evidence. Verify the pinned reference and reseal contract changes before review. [Agent instructions](https://github.com/Rfaering/Asrai/blob/main/AGENTS.md) · [Failure categories](https://github.com/Rfaering/Asrai/blob/main/factory/workflow.json) · [Development checks](https://github.com/Rfaering/Asrai/blob/main/docs/development.md)
+> /asrai-next
+
+The factory reads the [capability registry](https://github.com/Rfaering/Asrai/blob/main/specs/capabilities.json) and [accepted IDs](https://github.com/Rfaering/Asrai/blob/main/specs/accepted.json) on `main`. Among specified capabilities with accepted prerequisites, it picks the lowest priority number. An empty queue means no engine capability is ready. Ideas, website tasks and factory work can still be open in [GitHub issues](https://github.com/Rfaering/Asrai/issues).
+
+The builder commits source and focused tests. An independent reviewer checks the candidate from a separate trusted checkout, including all accepted regressions. Corrections return to the reviewer. A separate PR author uses the passing report to capture the live explorer and opens or updates the feature PR. The owner reviews the worked result, screenshots and CI before merging. Each merge accepts one capability.
+
+## Workflow example
+
+The [handoff prototype](https://github.com/Rfaering/Asrai/pull/68) showed a ball emerging from Issue and settling inside Review. [Spec PR #72](https://github.com/Rfaering/Asrai/pull/72) split that motion into two capabilities. [FC019](https://github.com/Rfaering/Asrai/pull/73) introduced timed node states. Its merge unlocked [FC020](https://github.com/Rfaering/Asrai/pull/76), which added eased marker travel. The [final checks](https://github.com/Rfaering/Asrai/actions/runs/48832372150) passed.
+
+## Picking up existing work
+
+Keep the existing issue, study or PR. If an example is still uncertain, explore it. If the behavior is chosen, specify the missing pieces. If the capability is ready, resume the matching feature PR. A disputed requirement returns to specification with a minimal example.
+
+The [three-stage workflow guide](https://github.com/Rfaering/Asrai/blob/47ca72529715d2959b01b653827cd9d779d58ee7/docs/github-workflow.md) covers the handoffs and [evaluation and trust](https://github.com/Rfaering/Asrai/blob/main/docs/evaluation.md) covers verification. The [architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) records the source revision of each audit.
 
 ## Occasional retrospective
 
@@ -43,8 +45,4 @@ Pick one improvement to trial on the next comparable capability. Record the chan
 
 ## Manual wiki refresh
 
-The workflow was reviewed against Asrai source revision [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d) on 2026-12-07. The selector found all 18 capabilities accepted and returned no next work. Independent acceptance for the audited source passed all 138 checks. See the [architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) for provenance and the [manual refresh procedure](https://github.com/Rfaering/Asrai/wiki/Refresh-the-Architecture-and-Workflow) for updating this page and the module assessments together.
-
-### Workflow example
-
-FC018 ran through issue #43 and PR #65. The final PR head passed independent acceptance and the merge recorded FC018 in the accepted list. GitHub closed the issue at merge. The visible records establish those endpoints. Time spent in builder and reviewer handoffs remains unknown. [Managing issue](https://github.com/Rfaering/Asrai/issues/43) · [Feature PR](https://github.com/Rfaering/Asrai/pull/65) · [Final independent acceptance job](https://github.com/Rfaering/Asrai/actions/runs/47869348758/job/146804532254) · [Accepted list at merge](https://github.com/Rfaering/Asrai/blob/5353f0bb831f2e282ccc581ad2bba411492efc10/specs/accepted.json#L16-L20)
+See the [manual refresh procedure](https://github.com/Rfaering/Asrai/wiki/Refresh-the-Architecture-and-Workflow) to revisit this example or update the architecture assessments.
