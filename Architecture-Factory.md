@@ -1,5 +1,11 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d) · [Factory Workflow](https://github.com/Rfaering/Asrai/wiki/Factory-Workflow)
 
+## Update for [85c5c19](https://github.com/Rfaering/Asrai/commit/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27) · 2026-12-12
+
+The [planner](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/factory/plan.mjs) reads the registry, issue map and accepted IDs at one fetched main revision before setup. It can stop, report an empty queue, select the next engine item or ask the orchestrator to inspect a named issue. Only the trusted selector issues a build packet. The orchestrator checks live prerequisites, stages and existing PRs for [named work](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/docs/github-workflow.md#named-issues).
+
+The [PR validator](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/factory/review.mjs) checks the mapped issue for engine work. Website PRs have their own classification, with protected paths taking precedence. Support PRs report outcome, architecture impact and evidence. Only a merged engine feature adds an accepted ID. [Planning tests](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/factory/tests/workflow.test.mjs) · [Review tests](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/factory/tests/review.test.mjs) · [Merged checks](https://github.com/Rfaering/Asrai/actions/runs/48960590526)
+
 ## Update for [c3934e8](https://github.com/Rfaering/Asrai/commit/c3934e80203eb8d68c5306c3628f7efd20a5ba15) · 2026-12-12
 
 The three repository skills describe how to explore, specify and implement. The registry and accepted IDs still determine technical readiness. The selector hands a ready implementation to `asrai-next`. With an empty queue, it clears the old task packet and directs the owner to exploration or specification. [Stage definitions](https://github.com/Rfaering/Asrai/blob/c3934e80203eb8d68c5306c3628f7efd20a5ba15/factory/workflow.json#L1-L20) · [Task packet](https://github.com/Rfaering/Asrai/blob/c3934e80203eb8d68c5306c3628f7efd20a5ba15/factory/cli.mjs#L11-L37)

@@ -24,11 +24,11 @@ The builder commits source and focused tests. An independent reviewer checks the
 
 ## Named issues
 
-[Ready issues](https://github.com/Rfaering/Asrai/issues?q=is%3Aissue%20is%3Aopen%20label%3Astage%3Aready) can include work outside the engine. On the merged workflow at [c3934e8](https://github.com/Rfaering/Asrai/commit/c3934e80203eb8d68c5306c3628f7efd20a5ba15), request that work directly by issue number in chat. The engine queue can be empty while support work is ready.
+[PR #80](https://github.com/Rfaering/Asrai/pull/80) added planning before setup. Bare `/asrai-next` checks the engine queue. A named engine request must still be next. A number outside the engine map prompts a live check of that exact issue, its dependencies and any open PR.
 
-**Proposed in [PR #80](https://github.com/Rfaering/Asrai/pull/80)** · In a checkout containing this change, `/asrai-next #63` checks the homepage editor issue and its prerequisites. If ready, it uses website browser tests and independent review. `/asrai-next #41` uses the explorer checks. An issue in discovery returns to exploration or specification. A named engine request must still be next in the registry. Bare `/asrai-next` checks for work before setup.
+For example, `/asrai-next #63` checks the homepage editor prerequisites. Once ready, it uses website browser tests and independent review. `/asrai-next #41` uses the explorer checks. Discovery, deferred and blocked issues stop before implementation.
 
-The [proposed guide](https://github.com/Rfaering/Asrai/blob/818f51a1af1258608844ed745f845b4a90780f0e/docs/github-workflow.md#named-issues) also keeps quick exploration free of maintenance. Specification and implementation reconcile the issue stages and wiki. Support PRs report outcome, architecture impact and evidence. Engine PRs retain the worked example, related tests, independent review and verification instructions.
+For work outside the engine, [specification](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/docs/github-workflow.md#specify-and-break-down-the-work) can finish with independently reviewed issues alone. [Named issues](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/docs/github-workflow.md#named-issues) follow checks by scope. Support PRs report outcome, architecture impact and evidence. Engine PRs also include a worked example, related tests, independent review and verification instructions.
 
 ## Workflow example
 
@@ -55,6 +55,6 @@ Pick one improvement to trial on the next comparable capability. Record the chan
 
 Each PR names the affected [Architecture](https://github.com/Rfaering/Asrai/wiki/Architecture) pages and explains what changes, or why the boundaries stay the same. The reviewer checks that explanation.
 
-At [c3934e8](https://github.com/Rfaering/Asrai/commit/c3934e80203eb8d68c5306c3628f7efd20a5ba15), each of the three commands compares the published wiki with merged main. It updates affected pages and resolved findings even if there is no ready capability. A merge observed during a run gets the same check. [PR #80](https://github.com/Rfaering/Asrai/pull/80) proposes doing this during specification and implementation. A merge between runs waits for the next eligible command.
+At specification and implementation entry and after an observed merge, the orchestrator [reconciles issues and the wiki](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/docs/github-workflow.md#keep-issues-and-the-wiki-current) against fetched main. This includes runs with an empty engine queue. Exploration skips upkeep. A merge between runs waits for the next eligible entry.
 
 See [routine updates and full audits](https://github.com/Rfaering/Asrai/wiki/Refresh-the-Architecture-and-Workflow) for the evidence and scoring rules.
