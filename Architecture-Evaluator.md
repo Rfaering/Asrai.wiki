@@ -1,5 +1,9 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [4329abd](https://github.com/Rfaering/Asrai/commit/4329abdb32589aaeec4efeb034a65bd06bed92d3) · 2026-12-13
+
+The shared engine exposes `previewFrame` for intermediate explorer times. It runs the same bounded candidate exchange as `runFrameCase` and returns the rendered result with an empty check list. At fixture timestamps the explorer uses the full sequence so repeated and cross-time comparisons still apply. The CLI and acceptance rules are unchanged. [Shared engine](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/evaluation/engine.mjs) · [Explorer selection](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/docs/reviews/interactive/preview.mjs) · [Merged checks](https://github.com/Rfaering/Asrai/actions/runs/49124759720)
+
 ## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
 
 Two different timestamps can be required to produce identical bytes. The engine saves each sampled response and checks a hold against the specified earlier sample. Browser measurements feed the paint, completion stroke and handoff comparisons in `frame-motion.mjs`. The explorer uses the same verdict. [Hold check](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/evaluation/engine.mjs#L169-L182) · [Motion checks](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/evaluation/lib/frame-motion.mjs#L9-L53)
