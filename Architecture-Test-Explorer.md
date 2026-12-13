@@ -1,5 +1,9 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [eed71da](https://github.com/Rfaering/Asrai/commit/eed71dac78c96a112144c45101822fe173686843) · 2026-12-13
+
+The [expected results panel](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/docs/reviews/interactive/review.mjs) shows a routed marker’s expected coordinates and radius alongside the selected edge and accent. The [browser checks](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/docs/reviews/interactive/verify-frames.mjs) exercise this display with controlled frames. Product verification still uses the shared evaluator.
+
 ## Update for [4329abd](https://github.com/Rfaering/Asrai/commit/4329abdb32589aaeec4efeb034a65bd06bed92d3) · 2026-12-13
 
 The explorer now supports play, pause, replay and seeking on timed examples. It waits for the current response, discards obsolete replies and stops at the last authored sample time. At sampled times the explorer shows the full fixture result. Between samples it shows **Preview only**. Diagnostics keep their fixed views. The browser check compares the SVG and verdict after both seeking and playing to the same time. [Explorer controls](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/docs/reviews/interactive/review.mjs) · [Preview endpoint](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/docs/reviews/interactive/preview.mjs) · [Playback tests](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/docs/reviews/interactive/verify-playback.mjs) · [Merged checks](https://github.com/Rfaering/Asrai/actions/runs/49124759720)

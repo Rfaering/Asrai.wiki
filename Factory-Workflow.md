@@ -34,6 +34,8 @@ For work outside the engine, [specification](https://github.com/Rfaering/Asrai/b
 
 The [handoff prototype](https://github.com/Rfaering/Asrai/pull/68) showed a ball emerging from Issue and settling inside Review. [Spec PR #72](https://github.com/Rfaering/Asrai/pull/72) split that motion into two capabilities. [FC019](https://github.com/Rfaering/Asrai/pull/73) introduced timed node states. Its merge unlocked [FC020](https://github.com/Rfaering/Asrai/pull/76), which added eased marker travel. The [final checks](https://github.com/Rfaering/Asrai/actions/runs/48832372150) passed.
 
+The [review loop specification](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/specs/animation-review-loop.md) illustrates independent dependencies. At its merge, the [registry](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/specs/capabilities.json) allowed FC021 and FC023 to start. FC021 had higher priority. FC022 requires FC021, and FC024 joins FC022 and FC023.
+
 ## Picking up existing work
 
 Keep the existing issue, study or PR. If an example is still uncertain, explore it. If the behavior is chosen, specify the missing pieces. If the capability is ready, resume the matching feature PR. A disputed requirement returns to specification with a minimal example.

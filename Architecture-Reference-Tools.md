@@ -1,5 +1,9 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [eed71da](https://github.com/Rfaering/Asrai/commit/eed71dac78c96a112144c45101822fe173686843) · 2026-12-13
+
+The [browser adapter](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/reference/browser.mjs) records route vertices at authored distances, stroke and marker paint, and arrow geometry for frame checks. The [44 static observations](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/reference/observations.json) are unchanged apart from the adapter digest.
+
 ## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
 
 The browser inspector now measures the drawn length and five points along a completion check. It transforms a marker’s center and radius into drawing coordinates. The evaluator uses these observations to decide whether the frame matches the authored expectation. [Check geometry](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/reference/browser.mjs#L259-L289) · [Marker geometry](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/reference/browser.mjs#L310-L330) · [Comparison](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/evaluation/lib/frame-motion.mjs#L14-L53)

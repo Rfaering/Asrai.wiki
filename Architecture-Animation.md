@@ -1,5 +1,9 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [eed71da](https://github.com/Rfaering/Asrai/commit/eed71dac78c96a112144c45101822fe173686843) · 2026-12-13
+
+The [review loop contract](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/specs/animation-review-loop.md) specifies opt-in routed handoffs, returning a node to idle and highlighting the chosen edge. The [recording](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/docs/discoveries/review-loop/review-loop.mp4) illustrates one explicitly timed revision. Each capability still needs its own implementation and acceptance. The [frame protocol](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/specs/protocol.md) remains unchanged.
+
 ## Update for [4329abd](https://github.com/Rfaering/Asrai/commit/4329abdb32589aaeec4efeb034a65bd06bed92d3) · 2026-12-13
 
 Playback stays in the clients. The homepage samples the accepted FC020 release and maps engine paint to its own palette. The explorer requests integer times through the evaluator and keeps unchecked previews distinct from authored samples. The frame protocol is unchanged. [Homepage playback](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/website/site/playback.mjs) · [Website engine pin](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/website/engine.json) · [Explorer controls](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/docs/reviews/interactive/review.mjs) · [Shared engine](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/evaluation/engine.mjs)

@@ -1,5 +1,9 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [eed71da](https://github.com/Rfaering/Asrai/commit/eed71dac78c96a112144c45101822fe173686843) · 2026-12-13
+
+The [frame checks](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/evaluation/lib/frame-motion.mjs) compare expected route vertices, length, marker position, accent and arrow geometry with browser observations. [Controlled responses](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/reference/tests/handoffs.test.mjs) test the checks independently of engine support.
+
 ## Update for [4329abd](https://github.com/Rfaering/Asrai/commit/4329abdb32589aaeec4efeb034a65bd06bed92d3) · 2026-12-13
 
 The shared engine exposes `previewFrame` for intermediate explorer times. It runs the same bounded candidate exchange as `runFrameCase` and returns the rendered result with an empty check list. At fixture timestamps the explorer uses the full sequence so repeated and cross-time comparisons still apply. The CLI and acceptance rules are unchanged. [Shared engine](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/evaluation/engine.mjs) · [Explorer selection](https://github.com/Rfaering/Asrai/blob/4329abdb32589aaeec4efeb034a65bd06bed92d3/docs/reviews/interactive/preview.mjs) · [Merged checks](https://github.com/Rfaering/Asrai/actions/runs/49124759720)
