@@ -1,8 +1,8 @@
-<!-- asrai-reviewed-main: eed71dac78c96a112144c45101822fe173686843 -->
+<!-- asrai-reviewed-main: bdd0ee272cff42cce48a081f4c8211fc4274a9be -->
 
-**Latest architecture update · 2026-12-13 · [eed71da](https://github.com/Rfaering/Asrai/commit/eed71dac78c96a112144c45101822fe173686843)**
+**Latest architecture update · 2026-12-14 · [bdd0ee2](https://github.com/Rfaering/Asrai/commit/bdd0ee272cff42cce48a081f4c8211fc4274a9be)**
 
-The [review loop specification](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/specs/animation-review-loop.md) defines four new capabilities. The engine is still accepted through [FC020](https://github.com/Rfaering/Asrai/blob/eed71dac78c96a112144c45101822fe173686843/specs/accepted.json).
+The [engine](https://github.com/Rfaering/Asrai/blob/bdd0ee272cff42cce48a081f4c8211fc4274a9be/specs/accepted.json) now supports reverse and offset straight handoffs. The [website](https://github.com/Rfaering/Asrai/blob/bdd0ee272cff42cce48a081f4c8211fc4274a9be/website/engine.json) remains on the earlier release with centered handoffs.
 
 Animation now owns movement validation. The dispatcher hands it the graph and scene, and the renderer draws the sampled result. This resolves the route ownership finding below. The remaining risk is that animation and rendering both rely on the same ordering of graph and scene entries.
 
@@ -31,6 +31,10 @@ Arrows show calls and data flow. Within product code, the dispatcher composes th
 ADR 0001 gives the documented reasons for plain graph and scene contracts, a pinned browser and trusted evaluation. ADR 0002 explains issue intent, PR evidence and owner-controlled acceptance. The scores below assess the implementation at the original audit revision. The review found no recorded rationale in those ADRs for the positional scene join, which the code explicitly uses for pairing. [Foundation ADR](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/docs/decisions/0001-foundation.md#L5-L18) · [Workflow ADR](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/docs/decisions/0002-github-workflow.md#L5-L13) · [Scene pairing](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/layout.mjs#L210-L228)
 
 ## Changes after the audit
+
+### Reverse and offset handoffs · 2026-12-14
+
+[PR #91](https://github.com/Rfaering/Asrai/pull/91) implements the first part of the [review loop specification](https://github.com/Rfaering/Asrai/blob/bdd0ee272cff42cce48a081f4c8211fc4274a9be/specs/animation-review-loop.md). Only [animation](https://github.com/Rfaering/Asrai/blob/bdd0ee272cff42cce48a081f4c8211fc4274a9be/src/animation.mjs) changes in the engine. The [passing checks](https://github.com/Rfaering/Asrai/actions/runs/49335467914) cover the feature and accepted regressions. Bent movement, node deactivation and route highlights remain specified.
 
 ### Review loop specification · 2026-12-13
 
