@@ -1,6 +1,8 @@
-<!-- asrai-reviewed-main: bdd0ee272cff42cce48a081f4c8211fc4274a9be -->
+<!-- asrai-reviewed-main: 1fa392059d00cd4daf71a321a20a942380421937 -->
 
-**Latest architecture update · 2026-12-14 · [bdd0ee2](https://github.com/Rfaering/Asrai/commit/bdd0ee272cff42cce48a081f4c8211fc4274a9be)**
+**Latest architecture update · 2026-12-15 · [1fa3920](https://github.com/Rfaering/Asrai/commit/1fa392059d00cd4daf71a321a20a942380421937)**
+
+The [factory](Architecture-Factory) now validates website impact in engine PRs. The [workflow](Factory-Workflow#website-examples) tracks examples through live verification separately from engine acceptance.
 
 The [engine](https://github.com/Rfaering/Asrai/blob/bdd0ee272cff42cce48a081f4c8211fc4274a9be/specs/accepted.json) now supports reverse and offset straight handoffs. The [website](https://github.com/Rfaering/Asrai/blob/bdd0ee272cff42cce48a081f4c8211fc4274a9be/website/engine.json) remains on the earlier release with centered handoffs.
 

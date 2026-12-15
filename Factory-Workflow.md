@@ -30,6 +30,10 @@ For example, `/asrai-next #63` checks the homepage editor prerequisites. Once re
 
 For work outside the engine, [specification](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/docs/github-workflow.md#specify-and-break-down-the-work) can finish with independently reviewed issues alone. [Named issues](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/docs/github-workflow.md#named-issues) follow checks by scope. Support PRs report outcome, architecture impact and evidence. Engine PRs also include a worked example, related tests, independent review and verification instructions.
 
+## Website examples
+
+Record [website impact](https://github.com/Rfaering/Asrai/blob/1fa392059d00cd4daf71a321a20a942380421937/docs/github-workflow.md#website-impact) in the specification, issue and PR. Extend a guide, add an example, link existing coverage or explain why the work is internal. Independent review checks the decision. For new work on the site, link one delivery issue back to its origin. Recheck the guide, pinned engine, preview and authorized deployment on subsequent runs. Only a verified live example completes delivery. [PR #95](https://github.com/Rfaering/Asrai/pull/95) left engine acceptance, deployment and merge permissions unchanged.
+
 ## Workflow example
 
 The [handoff prototype](https://github.com/Rfaering/Asrai/pull/68) showed a ball emerging from Issue and settling inside Review. [Spec PR #72](https://github.com/Rfaering/Asrai/pull/72) split that motion into two capabilities. [FC019](https://github.com/Rfaering/Asrai/pull/73) introduced timed node states. Its merge unlocked [FC020](https://github.com/Rfaering/Asrai/pull/76), which added eased marker travel. The [final checks](https://github.com/Rfaering/Asrai/actions/runs/48832372150) passed.
