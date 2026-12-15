@@ -1,5 +1,9 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [58a7db5](https://github.com/Rfaering/Asrai/commit/58a7db56a8a20b107af46ceeb52b951d20c09a30) · 2026-12-15
+
+The [Animation guide](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/site/guides.mjs) has one editable parcel delivery with two centered handoffs. Its [browser player](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/site/guide-example.mjs) sends the draft and an integer timestamp to `renderFrame` over a 5500 ms timeline. Editing or leaving the guide pauses playback. The other guides call `render` for static diagrams. All use the [FC020 website release](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/engine.json). [Guide tests](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/test/guides.test.mjs)
+
 ## Update for [bdd0ee2](https://github.com/Rfaering/Asrai/commit/bdd0ee272cff42cce48a081f4c8211fc4274a9be) · 2026-12-14
 
 FC021 adds `with routed handoff` for straight horizontal paths between rounded nodes in left-to-right diagrams. The [parser and sampler](https://github.com/Rfaering/Asrai/blob/bdd0ee272cff42cce48a081f4c8211fc4274a9be/src/animation.mjs) keep centered and routed presets distinct. The sampler eases over the absolute distance, then applies the direction to the offset at the actual port. The [return trip](https://github.com/Rfaering/Asrai/blob/bdd0ee272cff42cce48a081f4c8211fc4274a9be/docs/reviews/FC021/frame-paired-routed-handoffs-2050ms-renderFrame.png) follows the lower lane from Revise to Review. Layout, renderer, protocol and the site pin are unchanged.

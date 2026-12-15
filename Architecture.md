@@ -1,6 +1,8 @@
-<!-- asrai-reviewed-main: b0f694fefc96f4704badb19e49b69cf40e2dc4a7 -->
+<!-- asrai-reviewed-main: 58a7db56a8a20b107af46ceeb52b951d20c09a30 -->
 
-**Latest architecture update · 2026-12-15 · [b0f694f](https://github.com/Rfaering/Asrai/commit/b0f694fefc96f4704badb19e49b69cf40e2dc4a7)**
+**Latest architecture update · 2026-12-15 · [58a7db5](https://github.com/Rfaering/Asrai/commit/58a7db56a8a20b107af46ceeb52b951d20c09a30)**
+
+[PR #97](https://github.com/Rfaering/Asrai/pull/97) added four [flowchart guides](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/README.md#flowchart-guides). The website keeps drafts in memory and calls the same [pinned FC020 engine](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/engine.json) as the homepage. The [guide presentation code](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/site/guide-diagram.mjs) adjusts static labels, decision diamonds and return arrows in the browser. The engine scene stays unchanged. [Passing website checks](https://github.com/Rfaering/Asrai/actions/runs/49628246528/job/152841902476)
 
 [PR #96](https://github.com/Rfaering/Asrai/pull/96) added a required risk record to every PR. The [factory](Architecture-Factory) checks the rating against changed paths. The [handoff policy](Factory-Workflow#risk-and-handoff) reserves Medium and High merges for the owner. Engine acceptance and deployment are unchanged.
 
@@ -16,6 +18,7 @@ The [original audit](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9d
 
 ```text
 Caller → execute
+Homepage and guides → pinned browser engine → execute
 Acceptance and explorer → candidate subprocess → adapter → execute
 
 execute → static parser → canonical model + palette
