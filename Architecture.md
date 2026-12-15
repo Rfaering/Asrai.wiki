@@ -1,6 +1,8 @@
-<!-- asrai-reviewed-main: 1fa392059d00cd4daf71a321a20a942380421937 -->
+<!-- asrai-reviewed-main: b0f694fefc96f4704badb19e49b69cf40e2dc4a7 -->
 
-**Latest architecture update · 2026-12-15 · [1fa3920](https://github.com/Rfaering/Asrai/commit/1fa392059d00cd4daf71a321a20a942380421937)**
+**Latest architecture update · 2026-12-15 · [b0f694f](https://github.com/Rfaering/Asrai/commit/b0f694fefc96f4704badb19e49b69cf40e2dc4a7)**
+
+[PR #96](https://github.com/Rfaering/Asrai/pull/96) added a required risk record to every PR. The [factory](Architecture-Factory) checks the rating against changed paths. The [handoff policy](Factory-Workflow#risk-and-handoff) reserves Medium and High merges for the owner. Engine acceptance and deployment are unchanged.
 
 The [factory](Architecture-Factory) now validates website impact in engine PRs. The [workflow](Factory-Workflow#website-examples) tracks examples through live verification separately from engine acceptance.
 

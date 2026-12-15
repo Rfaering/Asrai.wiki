@@ -30,6 +30,12 @@ For example, `/asrai-next #63` checks the homepage editor prerequisites. Once re
 
 For work outside the engine, [specification](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/docs/github-workflow.md#specify-and-break-down-the-work) can finish with independently reviewed issues alone. [Named issues](https://github.com/Rfaering/Asrai/blob/85c5c19fee1ab4b7f31158dfc42ab4a50dcb8b27/docs/github-workflow.md#named-issues) follow checks by scope. Support PRs report outcome, architecture impact and evidence. Engine PRs also include a worked example, related tests, independent review and verification instructions.
 
+## Risk and handoff
+
+Every PR needs a visible `## Risk` section with Rating, Reason, Behavior, Failure and Verification on separate lines. The independent reviewer confirms or raises the proposed rating after checking the final diff, issue, discussion and evidence. A public editor change requires at least Medium. Protected workflow changes require High.
+
+Follow the [trusted handoff procedure](https://github.com/Rfaering/Asrai/blob/b0f694fefc96f4704badb19e49b69cf40e2dc4a7/docs/github-workflow.md#risk-and-handoff) from a clean checkout of current main. Respect holds and explicit draft requests. After marking verified drafts ready, wait for fresh factory checks. The owner merges Medium and High work, including all engine features. Only authorized, independently confirmed Minor editorial changes can use the immediate protected squash path. [PR #96](https://github.com/Rfaering/Asrai/pull/96) leaves native auto-merge disabled.
+
 ## Website examples
 
 Record [website impact](https://github.com/Rfaering/Asrai/blob/1fa392059d00cd4daf71a321a20a942380421937/docs/github-workflow.md#website-impact) in the specification, issue and PR. Extend a guide, add an example, link existing coverage or explain why the work is internal. Independent review checks the decision. For new work on the site, link one delivery issue back to its origin. Recheck the guide, pinned engine, preview and authorized deployment on subsequent runs. Only a verified live example completes delivery. [PR #95](https://github.com/Rfaering/Asrai/pull/95) left engine acceptance, deployment and merge permissions unchanged.
