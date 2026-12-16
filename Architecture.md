@@ -1,10 +1,10 @@
 <!-- asrai-reviewed-main: 8fa749df31f24871bbedc9a5c2fb42a69c4caf06 -->
 
-**Latest architecture update · 2026-12-15 · [8fa749d](https://github.com/Rfaering/Asrai/commit/8fa749df31f24871bbedc9a5c2fb42a69c4caf06)**
+**Latest architecture update · 2026-12-16 · [8fa749d](https://github.com/Rfaering/Asrai/commit/8fa749df31f24871bbedc9a5c2fb42a69c4caf06)**
 
 [PR #101](https://github.com/Rfaering/Asrai/pull/101) added `deactivate` to the [animation engine](Architecture-Animation). It clears a node’s check immediately and can ease its colors back to idle. The [accepted capabilities](https://github.com/Rfaering/Asrai/blob/8fa749df31f24871bbedc9a5c2fb42a69c4caf06/specs/accepted.json) now include FC023. Route highlighting remains [specified](https://github.com/Rfaering/Asrai/blob/8fa749df31f24871bbedc9a5c2fb42a69c4caf06/specs/animation-review-loop.md#fc024--highlight-the-active-route) for FC024.
 
-[PR #99](https://github.com/Rfaering/Asrai/pull/99) added bent handoffs to the [animation engine](Architecture-Animation). Layout supplies the path. Animation measures distance along its segments so the marker travels through turns without restarting its easing curve. The website still [pins FC020](https://github.com/Rfaering/Asrai/blob/8fa749df31f24871bbedc9a5c2fb42a69c4caf06/website/engine.json).
+[PR #99](https://github.com/Rfaering/Asrai/pull/99) added bent handoffs to the [animation engine](Architecture-Animation). Layout supplies the path. Animation measures distance along its segments so the marker travels through turns without restarting its easing curve. The website still [pins FC020](https://github.com/Rfaering/Asrai/blob/41be315e1ffa3f2a0d647d485b5e8831c5da0728/website/engine.json).
 
 [PR #97](https://github.com/Rfaering/Asrai/pull/97) added four [flowchart guides](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/README.md#flowchart-guides). The website keeps drafts in memory and calls the same [pinned FC020 engine](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/engine.json) as the homepage. The [guide presentation code](https://github.com/Rfaering/Asrai/blob/58a7db56a8a20b107af46ceeb52b951d20c09a30/website/site/guide-diagram.mjs) adjusts static labels, decision diamonds and return arrows in the browser. The engine scene stays unchanged. [Passing website checks](https://github.com/Rfaering/Asrai/actions/runs/49628246528/job/152841902476)
 
