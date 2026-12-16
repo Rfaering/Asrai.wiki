@@ -1,5 +1,9 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [ee28250](https://github.com/Rfaering/Asrai/commit/ee282503bd435b80d8d072c6302446fd859d47ff) · 2026-12-16
+
+For FC024 the [SVG renderer](https://github.com/Rfaering/Asrai/blob/ee282503bd435b80d8d072c6302446fd859d47ff/src/render.mjs) draws the selected edge with a 2.5-unit stroke and a separate local arrowhead definition. The visible ball shares the accent. Other edges retain their original paint and marker references. Inline consumers that rename SVG IDs need to preserve each edge’s own marker reference. The scene and public response stay unchanged. [Green approval path](https://github.com/Rfaering/Asrai/blob/ee282503bd435b80d8d072c6302446fd859d47ff/docs/reviews/FC024/frame-authored-review-loop-7270ms-renderFrame.png) · [Regression tests](https://github.com/Rfaering/Asrai/blob/ee282503bd435b80d8d072c6302446fd859d47ff/tests/animation.test.mjs)
+
 ## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
 
 Animation supplies eased progress. The renderer turns it into fill and stroke values and a partially drawn completion check. For a handoff, the sampler supplies both the center and radius of the circle. The renderer draws that circle after the nodes, so it remains visible at the ports. [Paint and checks](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/render.mjs#L26-L85) · [Marker and paint order](https://github.com/Rfaering/Asrai/blob/4dd0b97cf8204d91afaac4aae7a3890b05d085c2/src/render.mjs#L127-L142)

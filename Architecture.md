@@ -1,8 +1,10 @@
-<!-- asrai-reviewed-main: 8fa749df31f24871bbedc9a5c2fb42a69c4caf06 -->
+<!-- asrai-reviewed-main: ee282503bd435b80d8d072c6302446fd859d47ff -->
 
-**Latest architecture update · 2026-12-16 · [8fa749d](https://github.com/Rfaering/Asrai/commit/8fa749df31f24871bbedc9a5c2fb42a69c4caf06)**
+**Latest architecture update · 2026-12-16 · [ee28250](https://github.com/Rfaering/Asrai/commit/ee282503bd435b80d8d072c6302446fd859d47ff)**
 
-[PR #101](https://github.com/Rfaering/Asrai/pull/101) added `deactivate` to the [animation engine](Architecture-Animation). It clears a node’s check immediately and can ease its colors back to idle. The [accepted capabilities](https://github.com/Rfaering/Asrai/blob/8fa749df31f24871bbedc9a5c2fb42a69c4caf06/specs/accepted.json) now include FC023. Route highlighting remains [specified](https://github.com/Rfaering/Asrai/blob/8fa749df31f24871bbedc9a5c2fb42a69c4caf06/specs/animation-review-loop.md#fc024--highlight-the-active-route) for FC024.
+[PR #103](https://github.com/Rfaering/Asrai/pull/103) completed the [authored review loop](https://github.com/Rfaering/Asrai/blob/ee282503bd435b80d8d072c6302446fd859d47ff/specs/animation-review-loop.md). The [animation sampler](Architecture-Animation) selects a route independently of ball visibility. The [renderer](Architecture-Rendering) highlights only that route. [FC024 is accepted](https://github.com/Rfaering/Asrai/blob/ee282503bd435b80d8d072c6302446fd859d47ff/specs/accepted.json) and the [website still pins FC020](https://github.com/Rfaering/Asrai/blob/ee282503bd435b80d8d072c6302446fd859d47ff/website/engine.json).
+
+[PR #101](https://github.com/Rfaering/Asrai/pull/101) added `deactivate` to the [animation engine](Architecture-Animation). It clears a node’s check immediately and can ease its colors back to idle. The [accepted capabilities](https://github.com/Rfaering/Asrai/blob/8fa749df31f24871bbedc9a5c2fb42a69c4caf06/specs/accepted.json) now include FC023.
 
 [PR #99](https://github.com/Rfaering/Asrai/pull/99) added bent handoffs to the [animation engine](Architecture-Animation). Layout supplies the path. Animation measures distance along its segments so the marker travels through turns without restarting its easing curve. The website still [pins FC020](https://github.com/Rfaering/Asrai/blob/41be315e1ffa3f2a0d647d485b5e8831c5da0728/website/engine.json).
 
