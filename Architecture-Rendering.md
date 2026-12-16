@@ -1,5 +1,9 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
+## Update for [49f061b](https://github.com/Rfaering/Asrai/commit/49f061b6b64e6bb0de11e5b299b9e1c7c077b36c) · 2026-12-16
+
+The [guide preview](https://github.com/Rfaering/Asrai/blob/49f061b6b64e6bb0de11e5b299b9e1c7c077b36c/website/site/preview-tools.mjs) assigns each SVG marker a local ID and rewrites each edge’s reference to the corresponding marker. In the edited parcel example, the route to Home can turn green while the Locker arrow stays gray. The [homepage palette](https://github.com/Rfaering/Asrai/blob/49f061b6b64e6bb0de11e5b299b9e1c7c077b36c/website/site/style.css) brightens amber and green on the dark canvas for the line, arrowhead and ball together. The [browser checks](https://github.com/Rfaering/Asrai/blob/49f061b6b64e6bb0de11e5b299b9e1c7c077b36c/website/browser-tools.mjs) follow each edge’s marker reference and check the computed colors.
+
 ## Update for [ee28250](https://github.com/Rfaering/Asrai/commit/ee282503bd435b80d8d072c6302446fd859d47ff) · 2026-12-16
 
 For FC024 the [SVG renderer](https://github.com/Rfaering/Asrai/blob/ee282503bd435b80d8d072c6302446fd859d47ff/src/render.mjs) draws the selected edge with a 2.5-unit stroke and a separate local arrowhead definition. The visible ball shares the accent. Other edges retain their original paint and marker references. Inline consumers that rename SVG IDs need to preserve each edge’s own marker reference. The scene and public response stay unchanged. [Green approval path](https://github.com/Rfaering/Asrai/blob/ee282503bd435b80d8d072c6302446fd859d47ff/docs/reviews/FC024/frame-authored-review-loop-7270ms-renderFrame.png) · [Regression tests](https://github.com/Rfaering/Asrai/blob/ee282503bd435b80d8d072c6302446fd859d47ff/tests/animation.test.mjs)
