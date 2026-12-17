@@ -1,4 +1,4 @@
-<!-- asrai-reviewed-main: 7e9a467634e027ee936a5d5cf842383037feb0df -->
+<!-- asrai-reviewed-main: 8c4640cdab8b61af38650e07700abe5d90e3ce11 -->
 
 **Latest architecture update · 2026-12-16 · [49f061b](https://github.com/Rfaering/Asrai/commit/49f061b6b64e6bb0de11e5b299b9e1c7c077b36c)**
 
