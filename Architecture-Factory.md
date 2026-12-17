@@ -1,5 +1,9 @@
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d) · [Factory Workflow](https://github.com/Rfaering/Asrai/wiki/Factory-Workflow)
 
+## Update for [133b7d2](https://github.com/Rfaering/Asrai/commit/133b7d21273e1df7ed5351d498f8896186b44cf4) · 2026-12-17
+
+The [PR validator](https://github.com/Rfaering/Asrai/blob/133b7d21273e1df7ed5351d498f8896186b44cf4/factory/review.mjs) and [trusted handoff](https://github.com/Rfaering/Asrai/blob/133b7d21273e1df7ed5351d498f8896186b44cf4/factory/handoff.mjs) check the same Demo section for changes to the site, its dependencies, build, preview or engine pin. They require a description and a GitHub attachment URL. Neither downloads the attachment. The reviewer checks playback against the built site. [Passing checks](https://github.com/Rfaering/Asrai/actions/runs/50127149269) · [Review tests](https://github.com/Rfaering/Asrai/blob/133b7d21273e1df7ed5351d498f8896186b44cf4/factory/tests/review.test.mjs)
+
 ## Update for [b0f694f](https://github.com/Rfaering/Asrai/commit/b0f694fefc96f4704badb19e49b69cf40e2dc4a7) · 2026-12-15
 
 The [risk validator](https://github.com/Rfaering/Asrai/blob/b0f694fefc96f4704badb19e49b69cf40e2dc4a7/factory/risk.mjs) checks the five required fields and enforces a minimum rating by path. The [local handoff command](https://github.com/Rfaering/Asrai/blob/b0f694fefc96f4704badb19e49b69cf40e2dc4a7/factory/handoff.mjs) checks the current base, PR head, linked issue, discussion, reviews and passing runs. A digest ties the independent review to that snapshot. The orchestrator must still confirm owner intent and permissions directly.

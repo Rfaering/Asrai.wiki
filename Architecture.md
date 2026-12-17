@@ -1,4 +1,8 @@
-<!-- asrai-reviewed-main: 8c4640cdab8b61af38650e07700abe5d90e3ce11 -->
+<!-- asrai-reviewed-main: 133b7d21273e1df7ed5351d498f8896186b44cf4 -->
+
+**Factory update · 2026-12-17 · [133b7d2](https://github.com/Rfaering/Asrai/commit/133b7d21273e1df7ed5351d498f8896186b44cf4)**
+
+[PR #109](https://github.com/Rfaering/Asrai/pull/109) added a [website demo check](Architecture-Factory) to PR validation and readiness. The [reviewer](Factory-Workflow#website-examples) verifies playback. The engine and website build are unchanged.
 
 **Latest architecture update · 2026-12-16 · [49f061b](https://github.com/Rfaering/Asrai/commit/49f061b6b64e6bb0de11e5b299b9e1c7c077b36c)**
 

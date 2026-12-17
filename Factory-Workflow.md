@@ -38,6 +38,8 @@ Follow the [trusted handoff procedure](https://github.com/Rfaering/Asrai/blob/b0
 
 ## Website examples
 
+For [website changes](https://github.com/Rfaering/Asrai/blob/133b7d21273e1df7ed5351d498f8896186b44cf4/docs/github-workflow.md#website-demos), record the built site with Capture and put the GitHub video attachment and a description under Demo before Evidence. Keep browser tests and screenshots. The independent reviewer plays the video from the PR against the current build before readiness. Leave the PR in draft if playback cannot be verified. Changes confined to website documentation, tests, test helpers, saved evidence or ignore rules are exempt.
+
 Record [website impact](https://github.com/Rfaering/Asrai/blob/1fa392059d00cd4daf71a321a20a942380421937/docs/github-workflow.md#website-impact) in the specification, issue and PR. Extend a guide, add an example, link existing coverage or explain why the work is internal. Independent review checks the decision. For new work on the site, link one delivery issue back to its origin. Recheck the guide, pinned engine, preview and authorized deployment on subsequent runs. Only a verified live example completes delivery. [PR #95](https://github.com/Rfaering/Asrai/pull/95) left engine acceptance, deployment and merge permissions unchanged.
 
 ## Workflow example
