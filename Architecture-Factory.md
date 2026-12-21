@@ -1,3 +1,8 @@
+
+**[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/factory/prose.mjs)**
+
+Trusted review examines committed paths and modes on both sides of renames before allowing lighter prose checks. The backlog and evidence tools now also handle XY001 alongside FC025–FC050.
+
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d) · [Factory Workflow](https://github.com/Rfaering/Asrai/wiki/Factory-Workflow)
 
 ## Update for [133b7d2](https://github.com/Rfaering/Asrai/commit/133b7d21273e1df7ed5351d498f8896186b44cf4) · 2026-12-17

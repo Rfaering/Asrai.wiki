@@ -1,3 +1,8 @@
+
+**[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/docs/reviews/interactive/review.mjs)**
+
+The explorer presents expected dash phases and XY pairs and scale from shared review data. These are specification examples pending engine acceptance.
+
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
 ## Update for [eed71da](https://github.com/Rfaering/Asrai/commit/eed71dac78c96a112144c45101822fe173686843) · 2026-12-13

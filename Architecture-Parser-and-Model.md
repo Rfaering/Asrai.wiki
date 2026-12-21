@@ -1,3 +1,8 @@
+
+**[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/specs/protocol.md)**
+
+The new contracts distinguish ordered flowchart data from a visible projection and define ordered category and value pairs for XY001. Both await implementation.
+
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
 ## Interface and ownership

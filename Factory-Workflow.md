@@ -1,3 +1,8 @@
+
+**[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/docs/github-workflow.md#prose-only-ci)**
+
+Trusted review can shorten CI for regular additions and edits to the README and eligible discovery and failure notes. Foundation checks remain mandatory. Pushes and missing or failed classification keep full checks.
+
 Type `/` in Codex from a current Asrai checkout. Choose the stage that fits your question. The owner reviews each result and decides whether to proceed. The three commands shipped in [PR #78](https://github.com/Rfaering/Asrai/pull/78).
 
 ## General exploration

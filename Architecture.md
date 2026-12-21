@@ -1,4 +1,9 @@
-<!-- asrai-reviewed-main: a66e82c2f2bfddb815d12c5d4687cd1e996f1bc5 -->
+<!-- asrai-reviewed-main: a38e947669ecdb187394d0097a7028ba87dadb07 -->
+
+**[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/specs/capabilities.json)**
+
+The factory now specifies 26 flowchart extensions and a first vertical bar series. These additions define examples and evaluation rules. Accepted product behavior still ends at FC024. Trusted CI also recognizes eligible prose changes. [CI checks](https://github.com/Rfaering/Asrai/actions/runs/50831536527) · [Flowchart checks](https://github.com/Rfaering/Asrai/actions/runs/50835855402) · [XY checks](https://github.com/Rfaering/Asrai/actions/runs/50838346010)
+
 
 **Factory update · 2026-12-17 · [133b7d2](https://github.com/Rfaering/Asrai/commit/133b7d21273e1df7ed5351d498f8896186b44cf4)**
 
