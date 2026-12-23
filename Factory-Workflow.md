@@ -1,3 +1,7 @@
+**Planning on current main · [4f30272](https://github.com/Rfaering/Asrai/commit/4f3027284e4d927794e63b6ef5d7379ed7e9ece1)**
+
+Verify the trusted origin and [start from current main](https://github.com/Rfaering/Asrai/blob/4f3027284e4d927794e63b6ef5d7379ed7e9ece1/docs/github-workflow.md#start-from-current-main) before specification or implementation. Use the fetched launcher for a saved checkout that predates this change. Read all four instruction files from the plan. Stop on failure and reconcile a changed revision before acting. Recheck the same request before setup and publication.
+
 **Engine screenshot checks · [9eedfa0](https://github.com/Rfaering/Asrai/commit/9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1)**
 
 When an engine PR head or base changes, [repeat independent verification](https://github.com/Rfaering/Asrai/blob/9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1/docs/github-workflow.md#refresh-screenshot-links). For unchanged source and approved images, the PR author can [preview all link updates](https://github.com/Rfaering/Asrai/blob/9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1/factory/refresh-evidence.mjs) locally and check the proposed diff before editing the body. Changed or uncertain evidence requires fresh review and capture. Wait for all five checks on the final revision.

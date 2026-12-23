@@ -1,4 +1,8 @@
-<!-- asrai-reviewed-main: 9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1 -->
+<!-- asrai-reviewed-main: 4f3027284e4d927794e63b6ef5d7379ed7e9ece1 -->
+
+**Planning on current main · [4f30272](https://github.com/Rfaering/Asrai/commit/4f3027284e4d927794e63b6ef5d7379ed7e9ece1)**
+
+[PR #156](https://github.com/Rfaering/Asrai/pull/156) ties [planning](Architecture-Factory) and [agent instructions](Factory-Workflow) to one fetched revision. Drafts now link to the registered specification. Product code and engine acceptance are unchanged. [Main checks](https://github.com/Rfaering/Asrai/actions/runs/51273004169)
 
 **Engine screenshot checks · [9eedfa0](https://github.com/Rfaering/Asrai/commit/9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1)**
 
