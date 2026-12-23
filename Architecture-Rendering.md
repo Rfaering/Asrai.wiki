@@ -1,3 +1,6 @@
+**Dotted links · [d14f439](https://github.com/Rfaering/Asrai/commit/d14f439135d8ee71b387650e1854bd383dd5546d)**
+
+The [SVG renderer](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/src/render.mjs) reads the edge stroke from the model and adds `stroke-dasharray="2 3"` to dotted paths. Direction still controls the arrowhead. Both styles use the same layout points. [Mixed link test](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/tests/flowchart-render.test.mjs)
 
 **[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/specs/flowchart-extensions.md)**
 

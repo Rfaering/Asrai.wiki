@@ -1,3 +1,6 @@
+**Dotted links · [d14f439](https://github.com/Rfaering/Asrai/commit/d14f439135d8ee71b387650e1854bd383dd5546d)**
+
+The [parser](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/src/flowchart.mjs) records an optional `stroke: "dotted"` for `A -.-> B` and `A -.- B`. The existing `directed` flag distinguishes the arrow from the open link. Solid links keep their previous representation. Dotted labels remain outside FC025. [Parsing examples](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/tests/flowchart-parsing.test.mjs)
 
 **[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/specs/protocol.md)**
 

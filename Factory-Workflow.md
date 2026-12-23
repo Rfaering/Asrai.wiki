@@ -1,3 +1,6 @@
+**Choose work from current main · [d14f439](https://github.com/Rfaering/Asrai/commit/d14f439135d8ee71b387650e1854bd383dd5546d)**
+
+Use the [queue run](https://github.com/Rfaering/Asrai/actions/workflows/queue.yml) for the current main SHA or reproduce it with `npm run --silent factory:queue` in a clean checkout. [FC026 was next](https://github.com/Rfaering/Asrai/actions/runs/50989894813) after FC025 merged. Check for holds and existing work before selection. Mapped engine readiness comes from [specifications and accepted dependencies](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/docs/github-workflow.md#engine-queue). Keep progress labels on engine issues and readiness labels on support work.
 
 **[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/docs/github-workflow.md#prose-only-ci)**
 

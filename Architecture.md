@@ -1,4 +1,8 @@
-<!-- asrai-reviewed-main: a38e947669ecdb187394d0097a7028ba87dadb07 -->
+<!-- asrai-reviewed-main: d14f439135d8ee71b387650e1854bd383dd5546d -->
+
+**Engine queue and dotted links · [d14f439](https://github.com/Rfaering/Asrai/commit/d14f439135d8ee71b387650e1854bd383dd5546d)**
+
+[FC025 is accepted](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/specs/accepted.json). The [parser](Architecture-Parser-and-Model) and [SVG renderer](Architecture-Rendering) support dotted links with or without an arrowhead. The [factory](Architecture-Factory) publishes a read-only queue on main. The website still [pins FC024](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/website/engine.json). [Queue change checks](https://github.com/Rfaering/Asrai/actions/runs/50987520795) · [Dotted link checks](https://github.com/Rfaering/Asrai/actions/runs/50989894675) · [Independent acceptance](https://github.com/Rfaering/Asrai/actions/runs/50988933519)
 
 **[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/specs/capabilities.json)**
 

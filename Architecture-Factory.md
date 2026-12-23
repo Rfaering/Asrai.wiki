@@ -1,3 +1,6 @@
+**Read-only engine queue · [d14f439](https://github.com/Rfaering/Asrai/commit/d14f439135d8ee71b387650e1854bd383dd5546d)**
+
+The [queue formatter](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/factory/queue.mjs) shares priority order, readiness and selection with the [backlog](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/factory/backlog.mjs). The [main workflow](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/.github/workflows/queue.yml) publishes the checked revision, next capability and unmet prerequisites. A full PR run previews its test merge. Neither starts work or writes issues. [Passing main run](https://github.com/Rfaering/Asrai/actions/runs/50989894813)
 
 **[Merged contracts and tooling · a38e947](https://github.com/Rfaering/Asrai/blob/a38e947669ecdb187394d0097a7028ba87dadb07/factory/prose.mjs)**
 
