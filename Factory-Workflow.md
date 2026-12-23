@@ -1,3 +1,7 @@
+**Engine screenshot checks · [9eedfa0](https://github.com/Rfaering/Asrai/commit/9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1)**
+
+When an engine PR head or base changes, [repeat independent verification](https://github.com/Rfaering/Asrai/blob/9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1/docs/github-workflow.md#refresh-screenshot-links). For unchanged source and approved images, the PR author can [preview all link updates](https://github.com/Rfaering/Asrai/blob/9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1/factory/refresh-evidence.mjs) locally and check the proposed diff before editing the body. Changed or uncertain evidence requires fresh review and capture. Wait for all five checks on the final revision.
+
 **Choose work from current main · [d14f439](https://github.com/Rfaering/Asrai/commit/d14f439135d8ee71b387650e1854bd383dd5546d)**
 
 Use the [queue run](https://github.com/Rfaering/Asrai/actions/workflows/queue.yml) for the current main SHA or reproduce it with `npm run --silent factory:queue` in a clean checkout. [FC026 was next](https://github.com/Rfaering/Asrai/actions/runs/50989894813) after FC025 merged. Check for holds and existing work before selection. Mapped engine readiness comes from [specifications and accepted dependencies](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/docs/github-workflow.md#engine-queue). Keep progress labels on engine issues and readiness labels on support work.

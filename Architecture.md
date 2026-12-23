@@ -1,4 +1,8 @@
-<!-- asrai-reviewed-main: d14f439135d8ee71b387650e1854bd383dd5546d -->
+<!-- asrai-reviewed-main: 9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1 -->
+
+**Engine screenshot checks · [9eedfa0](https://github.com/Rfaering/Asrai/commit/9eedfa0a879418adfb1cbb1dcf1f49e4c21798e1)**
+
+[PR #155](https://github.com/Rfaering/Asrai/pull/155) added early screenshot checks to [factory review](Architecture-Factory) and a [local preview](Factory-Workflow) for reviewed link changes. Independent acceptance still checks the evaluated paths and committed PNGs. [Main checks](https://github.com/Rfaering/Asrai/actions/runs/51267467356)
 
 **Engine queue and dotted links · [d14f439](https://github.com/Rfaering/Asrai/commit/d14f439135d8ee71b387650e1854bd383dd5546d)**
 
