@@ -1,3 +1,7 @@
+**Website publication · [a89dff4](https://github.com/Rfaering/Asrai/commit/a89dff4c33983e296c59368b9a237d363cde434c)**
+
+The [offline planner](https://github.com/Rfaering/Asrai/blob/a89dff4c33983e296c59368b9a237d363cde434c/factory/website-closeout.mjs) follows origin and delivery links in both directions. The [checklist module](https://github.com/Rfaering/Asrai/blob/a89dff4c33983e296c59368b9a237d363cde434c/factory/publication-checklist.mjs) matches rows by origin, issue and merged PR, then proposes edits. The orchestrator verifies the live site and applies authorized edits. The planner has no write or deployment permissions.
+
 **Planning on current main · [4f30272](https://github.com/Rfaering/Asrai/commit/4f3027284e4d927794e63b6ef5d7379ed7e9ece1)**
 
 The [launcher](https://github.com/Rfaering/Asrai/blob/4f3027284e4d927794e63b6ef5d7379ed7e9ece1/factory/plan.mjs) stages the [planner](https://github.com/Rfaering/Asrai/blob/4f3027284e4d927794e63b6ef5d7379ed7e9ece1/factory/selection.mjs) and backlog selector from a single fetched commit. It checks both local and remote main before returning instructions and the selected action. Only trusted setup can issue a task packet. [Local issue export](https://github.com/Rfaering/Asrai/blob/4f3027284e4d927794e63b6ef5d7379ed7e9ece1/factory/github.mjs) uses the registered specification for all 26 flowchart extensions. The original 15 entries retain core scope and discovery provenance.

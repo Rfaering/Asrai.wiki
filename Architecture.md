@@ -1,4 +1,8 @@
-<!-- asrai-reviewed-main: 4f3027284e4d927794e63b6ef5d7379ed7e9ece1 -->
+<!-- asrai-reviewed-main: a89dff4c33983e296c59368b9a237d363cde434c -->
+
+**Website publication · [a89dff4](https://github.com/Rfaering/Asrai/commit/a89dff4c33983e296c59368b9a237d363cde434c)**
+
+[PR #157](https://github.com/Rfaering/Asrai/pull/157) added [publication checks](Architecture-Factory) to [website upkeep](Factory-Workflow). [Checklist #151](https://github.com/Rfaering/Asrai/issues/151) keeps merged examples visible through publication, including those with closed engine issues. Engine acceptance is unchanged. [Main checks](https://github.com/Rfaering/Asrai/actions/runs/51277153657)
 
 **Planning on current main · [4f30272](https://github.com/Rfaering/Asrai/commit/4f3027284e4d927794e63b6ef5d7379ed7e9ece1)**
 

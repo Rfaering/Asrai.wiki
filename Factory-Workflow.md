@@ -1,3 +1,7 @@
+**Website publication · [a89dff4](https://github.com/Rfaering/Asrai/commit/a89dff4c33983e296c59368b9a237d363cde434c)**
+
+Run [publication reconciliation](https://github.com/Rfaering/Asrai/blob/a89dff4c33983e296c59368b9a237d363cde434c/docs/github-workflow.md#reconcile-publication) on entry to specification or implementation and after observing a merge. Use `node factory/website-closeout.mjs artifacts/publications.json --publications` with an up-to-date snapshot that includes closed origins. Verify the release build and Pages deployment jobs, served engine revision and each live lesson. Record the evidence on the origin and read it back before checking the row on [#151](https://github.com/Rfaering/Asrai/issues/151).
+
 **Planning on current main · [4f30272](https://github.com/Rfaering/Asrai/commit/4f3027284e4d927794e63b6ef5d7379ed7e9ece1)**
 
 Verify the trusted origin and [start from current main](https://github.com/Rfaering/Asrai/blob/4f3027284e4d927794e63b6ef5d7379ed7e9ece1/docs/github-workflow.md#start-from-current-main) before specification or implementation. Use the fetched launcher for a saved checkout that predates this change. Read all four instruction files from the plan. Stop on failure and reconcile a changed revision before acting. Recheck the same request before setup and publication.
