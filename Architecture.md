@@ -1,4 +1,8 @@
-<!-- asrai-reviewed-main: a89dff4c33983e296c59368b9a237d363cde434c -->
+<!-- asrai-reviewed-main: 283d80cb08fc7bd3e9f63435443291151f879ec1 -->
+
+**Thick links · [283d80c](https://github.com/Rfaering/Asrai/commit/283d80cb08fc7bd3e9f63435443291151f879ec1)**
+
+[FC026](https://github.com/Rfaering/Asrai/pull/159) adds thick arrows and open lines to the [edge model](Architecture-Parser-and-Model) and [SVG renderer](Architecture-Rendering). The [317 passing checks](https://github.com/Rfaering/Asrai/actions/runs/51534395847) cover the feature and accepted regressions. [Main checks](https://github.com/Rfaering/Asrai/actions/runs/51535249429)
 
 **Website publication · [a89dff4](https://github.com/Rfaering/Asrai/commit/a89dff4c33983e296c59368b9a237d363cde434c)**
 

@@ -1,3 +1,7 @@
+**Thick links · [283d80c](https://github.com/Rfaering/Asrai/commit/283d80cb08fc7bd3e9f63435443291151f879ec1)**
+
+The [renderer](https://github.com/Rfaering/Asrai/blob/283d80cb08fc7bd3e9f63435443291151f879ec1/src/render.mjs) paints a solid 3.5-unit stroke on the same layout points as the thin controls. Direction controls the tip. During a highlighted handoff the 2.5-unit accent takes precedence until the finish. See the [mixed paths](https://github.com/Rfaering/Asrai/blob/283d80cb08fc7bd3e9f63435443291151f879ec1/tests/flowchart-render.test.mjs) and [highlight boundaries](https://github.com/Rfaering/Asrai/blob/283d80cb08fc7bd3e9f63435443291151f879ec1/tests/animation.test.mjs).
+
 **Dotted links · [d14f439](https://github.com/Rfaering/Asrai/commit/d14f439135d8ee71b387650e1854bd383dd5546d)**
 
 The [SVG renderer](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/src/render.mjs) reads the edge stroke from the model and adds `stroke-dasharray="2 3"` to dotted paths. Direction still controls the arrowhead. Both styles use the same layout points. [Mixed link test](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/tests/flowchart-render.test.mjs)

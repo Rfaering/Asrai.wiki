@@ -1,3 +1,7 @@
+**Thick links · [283d80c](https://github.com/Rfaering/Asrai/commit/283d80cb08fc7bd3e9f63435443291151f879ec1)**
+
+The [parser](https://github.com/Rfaering/Asrai/blob/283d80cb08fc7bd3e9f63435443291151f879ec1/src/flowchart.mjs) records `stroke: "thick"` for both `A ==> B` and `A === B`. Only the first sets `directed` to true. Both require a target. [Inline labels on thick arrows](https://github.com/Rfaering/Asrai/issues/124) remain pending.
+
 **Dotted links · [d14f439](https://github.com/Rfaering/Asrai/commit/d14f439135d8ee71b387650e1854bd383dd5546d)**
 
 The [parser](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/src/flowchart.mjs) records an optional `stroke: "dotted"` for `A -.-> B` and `A -.- B`. The existing `directed` flag distinguishes the arrow from the open link. Solid links keep their previous representation. Dotted labels remain outside FC025. [Parsing examples](https://github.com/Rfaering/Asrai/blob/d14f439135d8ee71b387650e1854bd383dd5546d/tests/flowchart-parsing.test.mjs)
