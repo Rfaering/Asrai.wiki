@@ -1,3 +1,7 @@
+**Cylinder nodes · [88e45e2](https://github.com/Rfaering/Asrai/commit/88e45e2f5f9db76f4a9f9a5193f232587e390e42)**
+
+The [parser](https://github.com/Rfaering/Asrai/blob/88e45e2f5f9db76f4a9f9a5193f232587e390e42/src/flowchart.mjs) reads `A[(Orders)]` as one node with ID A, label Orders and shape `cylinder`. A later bare reference to A keeps the label and shape. Omitting the closing parenthesis in `A[(Orders]` gives a [syntax diagnostic](https://github.com/Rfaering/Asrai/blob/88e45e2f5f9db76f4a9f9a5193f232587e390e42/docs/reviews/FC028/cylinder-invalid-validate.png).
+
 **Circular nodes · [149b55f](https://github.com/Rfaering/Asrai/commit/149b55fe78824642d45eb98adfb306519dbd387b)**
 
 The [parser](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/src/flowchart.mjs) reads `A((Stop))` as one node with ID A, label Stop and shape `circle`. Single parentheses still mean rounded corners. A missing second closing parenthesis produces a [syntax diagnostic](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/tests/flowchart-validation.test.mjs).

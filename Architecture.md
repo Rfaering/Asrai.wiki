@@ -1,4 +1,8 @@
-<!-- asrai-reviewed-main: 149b55fe78824642d45eb98adfb306519dbd387b -->
+<!-- asrai-reviewed-main: 88e45e2f5f9db76f4a9f9a5193f232587e390e42 -->
+
+**Cylinder nodes · [88e45e2](https://github.com/Rfaering/Asrai/commit/88e45e2f5f9db76f4a9f9a5193f232587e390e42)**
+
+[FC028](https://github.com/Rfaering/Asrai/pull/165) adds [cylinder syntax](Architecture-Parser-and-Model) and shares rim geometry between [layout](Architecture-Layout) and [SVG rendering](Architecture-Rendering). The [ready run](https://github.com/Rfaering/Asrai/actions/runs/51969849952) passed 335 acceptance checks. This was the second automatic Medium merge under the [two-review policy](Factory-Workflow). [Main checks](https://github.com/Rfaering/Asrai/actions/runs/51970662343)
 
 **Circular nodes · [149b55f](https://github.com/Rfaering/Asrai/commit/149b55fe78824642d45eb98adfb306519dbd387b)**
 

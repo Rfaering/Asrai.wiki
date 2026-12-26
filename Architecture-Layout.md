@@ -1,3 +1,7 @@
+**Cylinder nodes · [88e45e2](https://github.com/Rfaering/Asrai/commit/88e45e2f5f9db76f4a9f9a5193f232587e390e42)**
+
+[Layout](https://github.com/Rfaering/Asrai/blob/88e45e2f5f9db76f4a9f9a5193f232587e390e42/src/layout.mjs) gives cylinders a height of 72 units and a minimum width of 96. Longer labels widen the grid cells. Horizontal links meet the straight sides. Vertical links meet the outside of each [elliptical rim](https://github.com/Rfaering/Asrai/blob/88e45e2f5f9db76f4a9f9a5193f232587e390e42/src/cylinder.mjs), even for [parallel lanes and loops](https://github.com/Rfaering/Asrai/blob/88e45e2f5f9db76f4a9f9a5193f232587e390e42/tests/flowchart-layout.test.mjs).
+
 **Circular nodes · [149b55f](https://github.com/Rfaering/Asrai/commit/149b55fe78824642d45eb98adfb306519dbd387b)**
 
 [Layout](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/src/layout.mjs) centers each node in a grid cell sized for the largest node. Circle bounds are square, at least 72 units across, and grow with label length. Long labels can increase spacing throughout the chart. The router uses the intersection of each lane with the circle to place endpoints, including [parallel links and loops inside subgraphs](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/tests/flowchart-layout.test.mjs).

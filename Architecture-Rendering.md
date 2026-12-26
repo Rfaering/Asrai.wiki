@@ -1,3 +1,7 @@
+**Cylinder nodes · [88e45e2](https://github.com/Rfaering/Asrai/commit/88e45e2f5f9db76f4a9f9a5193f232587e390e42)**
+
+The [SVG renderer](https://github.com/Rfaering/Asrai/blob/88e45e2f5f9db76f4a9f9a5193f232587e390e42/src/render.mjs) groups a closed body path and a full-width ellipse into one shape. In the [attached example](https://github.com/Rfaering/Asrai/blob/88e45e2f5f9db76f4a9f9a5193f232587e390e42/docs/reviews/FC028/cylinder-attached-render.png) the Orders label clears the lid and curved base. The arrow runs from the middle of the right side to rectangle Y. [Instant and timed completion marks](https://github.com/Rfaering/Asrai/blob/88e45e2f5f9db76f4a9f9a5193f232587e390e42/tests/animation.test.mjs) sit inside the lid.
+
 **Circular nodes · [149b55f](https://github.com/Rfaering/Asrai/commit/149b55fe78824642d45eb98adfb306519dbd387b)**
 
 The [SVG renderer](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/src/render.mjs) draws a filled, stroked circle centered in the square layout bounds. It uses half the width as the radius and centers the text. In the [attached example](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/docs/reviews/FC027/circle-attached-render.png) the arrow leaves Stop at the rightmost point and meets the left edge of the ordinary rectangle Y.
