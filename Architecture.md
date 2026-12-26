@@ -1,4 +1,8 @@
-<!-- asrai-reviewed-main: 0b3016b0abd53d3bc0affcac7ecd20c7f24038a6 -->
+<!-- asrai-reviewed-main: 149b55fe78824642d45eb98adfb306519dbd387b -->
+
+**Circular nodes · [149b55f](https://github.com/Rfaering/Asrai/commit/149b55fe78824642d45eb98adfb306519dbd387b)**
+
+[FC027](https://github.com/Rfaering/Asrai/pull/163) adds [circle syntax](Architecture-Parser-and-Model), [boundary routing](Architecture-Layout) and a [circular SVG outline](Architecture-Rendering). The [ready run](https://github.com/Rfaering/Asrai/actions/runs/51908817380) passed all 326 acceptance checks. This was the first automatic Medium merge under the [two-review policy](Factory-Workflow). [Main checks](https://github.com/Rfaering/Asrai/actions/runs/51909503510)
 
 **Two visual reviews · [0b3016b](https://github.com/Rfaering/Asrai/commit/0b3016b0abd53d3bc0affcac7ecd20c7f24038a6)**
 

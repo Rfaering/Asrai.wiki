@@ -1,3 +1,7 @@
+**Circular nodes · [149b55f](https://github.com/Rfaering/Asrai/commit/149b55fe78824642d45eb98adfb306519dbd387b)**
+
+The [SVG renderer](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/src/render.mjs) draws a filled, stroked circle centered in the square layout bounds. It uses half the width as the radius and centers the text. In the [attached example](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/docs/reviews/FC027/circle-attached-render.png) the arrow leaves Stop at the rightmost point and meets the left edge of the ordinary rectangle Y.
+
 **Thick links · [283d80c](https://github.com/Rfaering/Asrai/commit/283d80cb08fc7bd3e9f63435443291151f879ec1)**
 
 The [renderer](https://github.com/Rfaering/Asrai/blob/283d80cb08fc7bd3e9f63435443291151f879ec1/src/render.mjs) paints a solid 3.5-unit stroke on the same layout points as the thin controls. Direction controls the tip. During a highlighted handoff the 2.5-unit accent takes precedence until the finish. See the [mixed paths](https://github.com/Rfaering/Asrai/blob/283d80cb08fc7bd3e9f63435443291151f879ec1/tests/flowchart-render.test.mjs) and [highlight boundaries](https://github.com/Rfaering/Asrai/blob/283d80cb08fc7bd3e9f63435443291151f879ec1/tests/animation.test.mjs).

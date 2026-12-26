@@ -1,3 +1,7 @@
+**Circular nodes · [149b55f](https://github.com/Rfaering/Asrai/commit/149b55fe78824642d45eb98adfb306519dbd387b)**
+
+The [parser](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/src/flowchart.mjs) reads `A((Stop))` as one node with ID A, label Stop and shape `circle`. Single parentheses still mean rounded corners. A missing second closing parenthesis produces a [syntax diagnostic](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/tests/flowchart-validation.test.mjs).
+
 **Thick links · [283d80c](https://github.com/Rfaering/Asrai/commit/283d80cb08fc7bd3e9f63435443291151f879ec1)**
 
 The [parser](https://github.com/Rfaering/Asrai/blob/283d80cb08fc7bd3e9f63435443291151f879ec1/src/flowchart.mjs) records `stroke: "thick"` for both `A ==> B` and `A === B`. Only the first sets `directed` to true. Both require a target. [Inline labels on thick arrows](https://github.com/Rfaering/Asrai/issues/124) remain pending.

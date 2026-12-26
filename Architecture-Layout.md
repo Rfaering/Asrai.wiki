@@ -1,3 +1,7 @@
+**Circular nodes · [149b55f](https://github.com/Rfaering/Asrai/commit/149b55fe78824642d45eb98adfb306519dbd387b)**
+
+[Layout](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/src/layout.mjs) centers each node in a grid cell sized for the largest node. Circle bounds are square, at least 72 units across, and grow with label length. Long labels can increase spacing throughout the chart. The router uses the intersection of each lane with the circle to place endpoints, including [parallel links and loops inside subgraphs](https://github.com/Rfaering/Asrai/blob/149b55fe78824642d45eb98adfb306519dbd387b/tests/flowchart-layout.test.mjs).
+
 [Architecture index](https://github.com/Rfaering/Asrai/wiki/Architecture) · Audited [978299b](https://github.com/Rfaering/Asrai/commit/978299b0b07a90cb9db244a827b2689bd00f8a4d)
 
 ## Update for [4dd0b97](https://github.com/Rfaering/Asrai/commit/4dd0b97cf8204d91afaac4aae7a3890b05d085c2) · 2026-12-12
