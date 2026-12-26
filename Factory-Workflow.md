@@ -1,3 +1,7 @@
+**Two visual reviews · [0b3016b](https://github.com/Rfaering/Asrai/commit/0b3016b0abd53d3bc0affcac7ecd20c7f24038a6)**
+
+Under [the new policy](https://github.com/Rfaering/Asrai/blob/0b3016b0abd53d3bc0affcac7ecd20c7f24038a6/docs/github-workflow.md#two-visual-reviews), the independent reviewer and orchestrator each inspect all final images and send the author separate findings. Recheck the digest and obtain direct visual approvals after fresh ready checks. Leave design decisions, holds and uncertain results with the owner. Review the first five automatic Medium merges for missed defects and regressions.
+
 **Website publication · [a89dff4](https://github.com/Rfaering/Asrai/commit/a89dff4c33983e296c59368b9a237d363cde434c)**
 
 Run [publication reconciliation](https://github.com/Rfaering/Asrai/blob/a89dff4c33983e296c59368b9a237d363cde434c/docs/github-workflow.md#reconcile-publication) on entry to specification or implementation and after observing a merge. Use `node factory/website-closeout.mjs artifacts/publications.json --publications` with an up-to-date snapshot that includes closed origins. Verify the release build and Pages deployment jobs, served engine revision and each live lesson. Record the evidence on the origin and read it back before checking the row on [#151](https://github.com/Rfaering/Asrai/issues/151).

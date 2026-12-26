@@ -1,3 +1,7 @@
+**Two visual reviews · [0b3016b](https://github.com/Rfaering/Asrai/commit/0b3016b0abd53d3bc0affcac7ecd20c7f24038a6)**
+
+The [trusted handoff](https://github.com/Rfaering/Asrai/blob/0b3016b0abd53d3bc0affcac7ecd20c7f24038a6/factory/handoff.mjs) checks the selected issue, changed modules, runnable tests, acceptance append and planned evidence. [Visual review](https://github.com/Rfaering/Asrai/blob/0b3016b0abd53d3bc0affcac7ecd20c7f24038a6/factory/visual-review.mjs) checks distinct agent identifiers and findings bound to the reviewed state. The orchestrator verifies the sources of both decisions. CI stays read-only and the protected squash targets the exact head.
+
 **Website publication · [a89dff4](https://github.com/Rfaering/Asrai/commit/a89dff4c33983e296c59368b9a237d363cde434c)**
 
 The [offline planner](https://github.com/Rfaering/Asrai/blob/a89dff4c33983e296c59368b9a237d363cde434c/factory/website-closeout.mjs) follows origin and delivery links in both directions. The [checklist module](https://github.com/Rfaering/Asrai/blob/a89dff4c33983e296c59368b9a237d363cde434c/factory/publication-checklist.mjs) matches rows by origin, issue and merged PR, then proposes edits. The orchestrator verifies the live site and applies authorized edits. The planner has no write or deployment permissions.

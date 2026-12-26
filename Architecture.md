@@ -1,4 +1,8 @@
-<!-- asrai-reviewed-main: 283d80cb08fc7bd3e9f63435443291151f879ec1 -->
+<!-- asrai-reviewed-main: 0b3016b0abd53d3bc0affcac7ecd20c7f24038a6 -->
+
+**Two visual reviews · [0b3016b](https://github.com/Rfaering/Asrai/commit/0b3016b0abd53d3bc0affcac7ecd20c7f24038a6)**
+
+[PR #161](https://github.com/Rfaering/Asrai/pull/161) authorizes [eligible Medium engine merges](Architecture-Factory) after [two visual reviews](Factory-Workflow) and fresh ready checks. The owner retains all other Medium and High merges. [Main checks](https://github.com/Rfaering/Asrai/actions/runs/51906955585)
 
 **Thick links · [283d80c](https://github.com/Rfaering/Asrai/commit/283d80cb08fc7bd3e9f63435443291151f879ec1)**
 
